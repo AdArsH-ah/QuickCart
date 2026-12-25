@@ -1,0 +1,53 @@
+project:
+  name: QuickCart-PySpark
+  version: 1.0.0
+  seed: 42
+
+spark:
+  app_name: QuickCart-Data-Pipeline
+  master: "local[*]"
+  shuffle_partitions: 8
+  driver_memory: "4g"
+  sql_session_timezone: "UTC"
+  adaptive_enabled: true
+
+data_generation:
+  num_orders: 120000          # Batch 1 order-line records (>= 100,000 required)
+  num_batch2_orders: 20000    # Batch 2 incremental order-line records (Mission 9)
+  num_customers: 12000
+  num_products: 500
+  batch1_start_date: "2025-01-01"
+  batch1_end_date: "2025-09-30"
+  batch2_start_date: "2025-10-01"
+  batch2_end_date: "2025-11-30"
+
+paths:
+  raw_dir: "data/raw"
+  raw_batch2_dir: "data/raw_batch2"
+  reference_dir: "data/reference"
+  sample_dir: "data/sample"
+  clean_dir: "data/clean"
+  rejected_dir: "data/rejected"
+  curated_dir: "data/curated"
+  checkpoint_dir: "data/checkpoints"
+  reports_dir: "reports/analytics"
+  charts_dir: "reports/charts"
+  explain_dir: "reports/explain_plans"
+  benchmarks_dir: "reports/benchmarks"
+
+quality:
+  valid_channels: ["Web", "Mobile App", "Marketplace"]
+  valid_categories: ["Electronics", "Fashion", "Home & Kitchen", "Grocery", "Beauty", "Sports", "Books", "Toys"]
+  valid_segments: ["Consumer", "Corporate", "VIP", "SMB"]
+  valid_payment_methods: ["Credit Card", "Debit Card", "UPI", "Net Banking", "Wallet", "COD"]
+  valid_payment_statuses: ["SUCCESS", "FAILED", "PENDING", "REFUNDED"]
+  valid_delivery_statuses: ["DELIVERED", "IN_TRANSIT", "RETURNED", "CANCELLED", "DELAYED"]
+  max_discount_ratio: 0.70
+  price_anomaly_ratio_low: 0.30
+  price_anomaly_ratio_high: 2.50
+  payment_tolerance: 0.50
+
+storage:
+  order_partition_col: "order_month"
+  target_coalesce_partitions: 4
+  parquet_compression: "snappy"

@@ -1,0 +1,201 @@
+product_id,product_name,category,brand,list_price,active_flag
+PROD00001,PulseGear Electronics Series-2,MysteryItem,PulseGear,44954.22,Y
+PROD00002,CrestWear Fashion Series-3,UNKNOWN_CAT,CrestWear,4322.04,Y
+PROD00003,CrestWear Fashion Series-4,MysteryItem,CrestWear,1822.6,Y
+PROD00004,NovaTech Electronics Series-5,MysteryItem,NovaTech,21409.03,Y
+PROD00005,ModaLine Fashion Series-6,UNKNOWN_CAT,ModaLine,1221.44,Y
+PROD00006,PulseGear Electronics Series-7,UNKNOWN_CAT,PulseGear,41190.89,Y
+PROD00007,TitanFit Sports Series-8,Sports,TitanFit,-9885.89,Y
+PROD00008,UrbanThread Fashion Series-9,Fashion,UrbanThread,-3692.78,Y
+PROD00009,ApexAudio Electronics Series-10,Electronics,ApexAudio,-37495.42,Y
+PROD00010,HearthPro Home Series-11,Home & Kitchen,HearthPro,-6231.95,Y
+PROD00011,CasaPure Home Series-12,Home & Kitchen,CasaPure,902.14,N
+PROD00012,ApexAudio Electronics Series-13,Electronics,ApexAudio,29454.3,Y
+PROD00013,EcoHome Home Series-14,Home & Kitchen,EcoHome,9627.96,Y
+PROD00014,UrbanThread Fashion Series-15,Fashion,UrbanThread,2886.19,Y
+PROD00015,PulseGear Electronics Series-16,Electronics,PulseGear,18427.71,N
+PROD00016,VoltEdge Electronics Series-17,Electronics,VoltEdge,40781.66,Y
+PROD00017,OrbitBooks Books Series-18,Books,OrbitBooks,484.83,Y
+PROD00018,EcoHome Home Series-19,Home & Kitchen,EcoHome,4062.16,Y
+PROD00019,GlowAura Beauty Series-20,Beauty,GlowAura,2633.31,Y
+PROD00020,VelvetMode Fashion Series-21,Fashion,VelvetMode,3858.27,Y
+PROD00021,NovaTech Electronics Series-22,Electronics,NovaTech,26635.3,Y
+PROD00022,LumixCore Electronics Series-23,Electronics,LumixCore,46802.85,Y
+PROD00023,StrideMax Sports Series-24,Sports,StrideMax,9204.39,Y
+PROD00024,CrestWear Fashion Series-25,Fashion,CrestWear,5503.69,Y
+PROD00025,NovaTech Electronics Series-26,Electronics,NovaTech,17114.93,Y
+PROD00026,VoltEdge Electronics Series-27,Electronics,VoltEdge,33768.3,Y
+PROD00027,PageTurner Books Series-28,Books,PageTurner,1028.31,Y
+PROD00028,PulseGear Electronics Series-29,Electronics,PulseGear,41475.66,Y
+PROD00029,PlayGrid Toys Series-30,Toys,PlayGrid,2628.66,Y
+PROD00030,VoltEdge Electronics Series-31,Electronics,VoltEdge,5464.47,Y
+PROD00031,AeroStitch Fashion Series-32,Fashion,AeroStitch,559.21,Y
+PROD00032,HearthPro Home Series-33,Home & Kitchen,HearthPro,10756.29,Y
+PROD00033,ApexAudio Electronics Series-34,Electronics,ApexAudio,34714.88,Y
+PROD00034,SteelCraft Home Series-35,Home & Kitchen,SteelCraft,5865.64,Y
+PROD00035,AeroPlay Sports Series-36,Sports,AeroPlay,3431.82,Y
+PROD00036,CrestWear Fashion Series-37,Fashion,CrestWear,4826.91,Y
+PROD00037,UrbanThread Fashion Series-38,Fashion,UrbanThread,4180.89,Y
+PROD00038,GlowAura Beauty Series-39,Beauty,GlowAura,235.21,Y
+PROD00039,NovaTech Electronics Series-40,Electronics,NovaTech,22826.95,Y
+PROD00040,PlayGrid Toys Series-1,Toys,PlayGrid,2426.73,Y
+PROD00041,VoltEdge Electronics Series-2,Electronics,VoltEdge,16499.87,Y
+PROD00042,GlowAura Beauty Series-3,Beauty,GlowAura,3962.03,Y
+PROD00043,AeroStitch Fashion Series-4,Fashion,AeroStitch,1779.94,Y
+PROD00044,ModaLine Fashion Series-5,Fashion,ModaLine,788.27,Y
+PROD00045,GreenLeaf Grocery Series-6,Grocery,GreenLeaf,429.51,Y
+PROD00046,CrestWear Fashion Series-7,Fashion,CrestWear,3133.59,Y
+PROD00047,VoltEdge Electronics Series-8,Electronics,VoltEdge,44874.77,Y
+PROD00048,BioBloom Beauty Series-9,Beauty,BioBloom,2635.94,Y
+PROD00049,PureMist Beauty Series-10,Beauty,PureMist,2097.07,Y
+PROD00050,PulseGear Electronics Series-11,Electronics,PulseGear,28940.87,Y
+PROD00051,PlayGrid Toys Series-12,Toys,PlayGrid,848.0,Y
+PROD00052,VelvetMode Fashion Series-13,Fashion,VelvetMode,5168.84,Y
+PROD00053,ChefNest Home Series-14,Home & Kitchen,ChefNest,5581.63,N
+PROD00054,ChefNest Home Series-15,Home & Kitchen,ChefNest,6749.96,Y
+PROD00055,SagaPub Books Series-16,Books,SagaPub,1399.73,Y
+PROD00056,CasaPure Home Series-17,Home & Kitchen,CasaPure,5501.46,Y
+PROD00057,NovaTech Electronics Series-18,Electronics,NovaTech,41969.27,Y
+PROD00058,PureMist Beauty Series-19,Beauty,PureMist,1296.8,Y
+PROD00059,VoltEdge Electronics Series-20,Electronics,VoltEdge,46874.36,Y
+PROD00060,TitanFit Sports Series-21,Sports,TitanFit,2211.3,Y
+PROD00061,PureGrain Grocery Series-22,Grocery,PureGrain,328.09,Y
+PROD00062,PlayGrid Toys Series-23,Toys,PlayGrid,4721.83,Y
+PROD00063,NovaTech Electronics Series-24,Electronics,NovaTech,27821.17,Y
+PROD00064,SteelCraft Home Series-25,Home & Kitchen,SteelCraft,955.49,Y
+PROD00065,VoltEdge Electronics Series-26,Electronics,VoltEdge,21710.26,Y
+PROD00066,DailyRoot Grocery Series-27,Grocery,DailyRoot,967.52,Y
+PROD00067,PulseGear Electronics Series-28,Electronics,PulseGear,10442.78,Y
+PROD00068,UrbanThread Fashion Series-29,Fashion,UrbanThread,1081.2,Y
+PROD00069,ModaLine Fashion Series-30,Fashion,ModaLine,587.2,Y
+PROD00070,FlexCore Sports Series-31,Sports,FlexCore,1222.37,Y
+PROD00071,SteelCraft Home Series-32,Home & Kitchen,SteelCraft,2911.38,Y
+PROD00072,AeroStitch Fashion Series-33,Fashion,AeroStitch,5081.29,Y
+PROD00073,LumixCore Electronics Series-34,Electronics,LumixCore,13755.09,Y
+PROD00074,VelvetMode Fashion Series-35,Fashion,VelvetMode,5974.65,Y
+PROD00075,UrbanThread Fashion Series-36,Fashion,UrbanThread,6102.42,Y
+PROD00076,AeroStitch Fashion Series-37,Fashion,AeroStitch,1470.33,Y
+PROD00077,HarvestCo Grocery Series-38,Grocery,HarvestCo,748.87,Y
+PROD00078,FreshFarm Grocery Series-39,Grocery,FreshFarm,633.37,Y
+PROD00079,LumixCore Electronics Series-40,Electronics,LumixCore,14585.99,Y
+PROD00080,InsightPress Books Series-1,Books,InsightPress,680.34,Y
+PROD00081,CrestWear Fashion Series-2,Fashion,CrestWear,3528.33,Y
+PROD00082,VoltEdge Electronics Series-3,Electronics,VoltEdge,4922.63,Y
+PROD00083,PulseGear Electronics Series-4,Electronics,PulseGear,9393.32,Y
+PROD00084,CrestWear Fashion Series-5,Fashion,CrestWear,2886.79,Y
+PROD00085,NovaTech Electronics Series-6,Electronics,NovaTech,6545.17,Y
+PROD00086,CrestWear Fashion Series-7,Fashion,CrestWear,6086.21,Y
+PROD00087,VelvetMode Fashion Series-8,Fashion,VelvetMode,1736.88,Y
+PROD00088,CasaPure Home Series-9,Home & Kitchen,CasaPure,7585.34,N
+PROD00089,LumixCore Electronics Series-10,Electronics,LumixCore,1079.17,Y
+PROD00090,LumixCore Electronics Series-11,Electronics,LumixCore,46814.41,N
+PROD00091,PulseGear Electronics Series-12,Electronics,PulseGear,44690.6,Y
+PROD00092,FreshFarm Grocery Series-13,Grocery,FreshFarm,792.51,Y
+PROD00093,HearthPro Home Series-14,Home & Kitchen,HearthPro,9440.85,Y
+PROD00094,HearthPro Home Series-15,Home & Kitchen,HearthPro,6625.89,Y
+PROD00095,NovaTech Electronics Series-16,Electronics,NovaTech,23989.39,Y
+PROD00096,NovaTech Electronics Series-17,Electronics,NovaTech,24138.71,Y
+PROD00097,VelvetMode Fashion Series-18,Fashion,VelvetMode,6308.79,Y
+PROD00098,PureMist Beauty Series-19,Beauty,PureMist,948.56,Y
+PROD00099,SilkTone Beauty Series-20,Beauty,SilkTone,3564.78,Y
+PROD00100,PureMist Beauty Series-21,Beauty,PureMist,1748.5,Y
+PROD00101,MiniCraft Toys Series-22,Toys,MiniCraft,3919.85,Y
+PROD00102,HearthPro Home Series-23,Home & Kitchen,HearthPro,9655.7,Y
+PROD00103,LumixCore Electronics Series-24,Electronics,LumixCore,11685.36,Y
+PROD00104,PulseGear Electronics Series-25,Electronics,PulseGear,34063.84,Y
+PROD00105,LumixCore Electronics Series-26,Electronics,LumixCore,28681.12,Y
+PROD00106,DailyRoot Grocery Series-27,Grocery,DailyRoot,682.77,Y
+PROD00107,LumixCore Electronics Series-28,Electronics,LumixCore,23962.82,Y
+PROD00108,PulseGear Electronics Series-29,Electronics,PulseGear,9081.71,Y
+PROD00109,ModaLine Fashion Series-30,Fashion,ModaLine,649.42,Y
+PROD00110,PageTurner Books Series-31,Books,PageTurner,1597.94,Y
+PROD00111,NovaTech Electronics Series-32,Electronics,NovaTech,4911.8,Y
+PROD00112,GreenLeaf Grocery Series-33,Grocery,GreenLeaf,1339.37,Y
+PROD00113,EcoHome Home Series-34,Home & Kitchen,EcoHome,9128.52,Y
+PROD00114,LumixCore Electronics Series-35,Electronics,LumixCore,23265.11,Y
+PROD00115,SagaPub Books Series-36,Books,SagaPub,367.14,Y
+PROD00116,LumixCore Electronics Series-37,Electronics,LumixCore,25372.31,Y
+PROD00117,BioBloom Beauty Series-38,Beauty,BioBloom,3576.41,N
+PROD00118,ApexAudio Electronics Series-39,Electronics,ApexAudio,44462.35,Y
+PROD00119,LumixCore Electronics Series-40,Electronics,LumixCore,5885.58,Y
+PROD00120,ModaLine Fashion Series-1,Fashion,ModaLine,5745.39,Y
+PROD00121,ApexAudio Electronics Series-2,Electronics,ApexAudio,30036.1,Y
+PROD00122,SilkTone Beauty Series-3,Beauty,SilkTone,2135.64,Y
+PROD00123,SteelCraft Home Series-4,Home & Kitchen,SteelCraft,7882.4,Y
+PROD00124,HarvestCo Grocery Series-5,Grocery,HarvestCo,1149.86,Y
+PROD00125,SagaPub Books Series-6,Books,SagaPub,1307.19,Y
+PROD00126,ApexAudio Electronics Series-7,Electronics,ApexAudio,28967.22,Y
+PROD00127,DailyRoot Grocery Series-8,Grocery,DailyRoot,1041.43,Y
+PROD00128,AeroStitch Fashion Series-9,Fashion,AeroStitch,1704.17,Y
+PROD00129,PeakMotion Sports Series-10,Sports,PeakMotion,2517.27,Y
+PROD00130,NovaTech Electronics Series-11,Electronics,NovaTech,34202.75,Y
+PROD00131,MiniCraft Toys Series-12,Toys,MiniCraft,3581.22,Y
+PROD00132,VelvetMode Fashion Series-13,Fashion,VelvetMode,3322.66,Y
+PROD00133,ChefNest Home Series-14,Home & Kitchen,ChefNest,2535.23,Y
+PROD00134,CasaPure Home Series-15,Home & Kitchen,CasaPure,11725.5,Y
+PROD00135,EcoHome Home Series-16,Home & Kitchen,EcoHome,2970.25,Y
+PROD00136,CrestWear Fashion Series-17,Fashion,CrestWear,6471.82,Y
+PROD00137,EcoHome Home Series-18,Home & Kitchen,EcoHome,5478.17,N
+PROD00138,NovaTech Electronics Series-19,Electronics,NovaTech,39526.26,Y
+PROD00139,PulseGear Electronics Series-20,Electronics,PulseGear,32641.24,Y
+PROD00140,LumixCore Electronics Series-21,Electronics,LumixCore,4309.28,Y
+PROD00141,HarvestCo Grocery Series-22,Grocery,HarvestCo,1161.54,Y
+PROD00142,ModaLine Fashion Series-23,Fashion,ModaLine,3623.49,Y
+PROD00143,LumixCore Electronics Series-24,Electronics,LumixCore,2224.88,Y
+PROD00144,VoltEdge Electronics Series-25,Electronics,VoltEdge,11706.83,Y
+PROD00145,ModaLine Fashion Series-26,Fashion,ModaLine,5960.55,N
+PROD00146,LumixCore Electronics Series-27,Electronics,LumixCore,7659.61,Y
+PROD00147,ApexAudio Electronics Series-28,Electronics,ApexAudio,41917.94,N
+PROD00148,HearthPro Home Series-29,Home & Kitchen,HearthPro,7989.1,Y
+PROD00149,PulseGear Electronics Series-30,Electronics,PulseGear,4277.48,Y
+PROD00150,SteelCraft Home Series-31,Home & Kitchen,SteelCraft,10044.37,Y
+PROD00151,NovaTech Electronics Series-32,Electronics,NovaTech,31118.04,Y
+PROD00152,CasaPure Home Series-33,Home & Kitchen,CasaPure,5330.05,Y
+PROD00153,UrbanThread Fashion Series-34,Fashion,UrbanThread,2444.83,Y
+PROD00154,CasaPure Home Series-35,Home & Kitchen,CasaPure,2101.31,Y
+PROD00155,VelvetMode Fashion Series-36,Fashion,VelvetMode,3338.08,Y
+PROD00156,VelvetMode Fashion Series-37,Fashion,VelvetMode,2127.02,N
+PROD00157,FlexCore Sports Series-38,Sports,FlexCore,3143.39,Y
+PROD00158,CrestWear Fashion Series-39,Fashion,CrestWear,4772.46,Y
+PROD00159,GlowAura Beauty Series-40,Beauty,GlowAura,3389.22,Y
+PROD00160,VoltEdge Electronics Series-1,Electronics,VoltEdge,2927.92,Y
+PROD00161,VoltEdge Electronics Series-2,Electronics,VoltEdge,20333.52,Y
+PROD00162,PulseGear Electronics Series-3,Electronics,PulseGear,19030.66,Y
+PROD00163,ChefNest Home Series-4,Home & Kitchen,ChefNest,8787.49,Y
+PROD00164,CrestWear Fashion Series-5,Fashion,CrestWear,5501.58,Y
+PROD00165,LuxeDrop Beauty Series-6,Beauty,LuxeDrop,4155.65,N
+PROD00166,ModaLine Fashion Series-7,Fashion,ModaLine,1977.34,Y
+PROD00167,SteelCraft Home Series-8,Home & Kitchen,SteelCraft,2436.42,Y
+PROD00168,DailyRoot Grocery Series-9,Grocery,DailyRoot,618.66,Y
+PROD00169,VoltEdge Electronics Series-10,Electronics,VoltEdge,41291.14,Y
+PROD00170,CrestWear Fashion Series-11,Fashion,CrestWear,4940.66,Y
+PROD00171,BrightKid Toys Series-12,Toys,BrightKid,478.89,Y
+PROD00172,HarvestCo Grocery Series-13,Grocery,HarvestCo,666.31,Y
+PROD00173,ModaLine Fashion Series-14,Fashion,ModaLine,3406.63,Y
+PROD00174,LumixCore Electronics Series-15,Electronics,LumixCore,7230.16,Y
+PROD00175,VoltEdge Electronics Series-16,Electronics,VoltEdge,42819.31,Y
+PROD00176,FunSpark Toys Series-17,Toys,FunSpark,4113.62,Y
+PROD00177,DailyRoot Grocery Series-18,Grocery,DailyRoot,933.05,Y
+PROD00178,AeroStitch Fashion Series-19,Fashion,AeroStitch,2729.37,Y
+PROD00179,HearthPro Home Series-20,Home & Kitchen,HearthPro,8396.19,Y
+PROD00180,LumixCore Electronics Series-21,Electronics,LumixCore,26253.51,Y
+PROD00181,UrbanThread Fashion Series-22,Fashion,UrbanThread,1438.73,Y
+PROD00182,ModaLine Fashion Series-23,Fashion,ModaLine,3362.13,Y
+PROD00183,LumixCore Electronics Series-24,Electronics,LumixCore,38721.05,Y
+PROD00184,HearthPro Home Series-25,Home & Kitchen,HearthPro,2960.61,Y
+PROD00185,PulseGear Electronics Series-26,Electronics,PulseGear,3361.56,Y
+PROD00186,PulseGear Electronics Series-27,Electronics,PulseGear,36688.02,Y
+PROD00187,ApexAudio Electronics Series-28,Electronics,ApexAudio,30778.29,Y
+PROD00188,VoltEdge Electronics Series-29,Electronics,VoltEdge,28532.51,Y
+PROD00189,CasaPure Home Series-30,Home & Kitchen,CasaPure,11177.18,Y
+PROD00190,AeroStitch Fashion Series-31,Fashion,AeroStitch,5375.72,Y
+PROD00191,VelvetMode Fashion Series-32,Fashion,VelvetMode,4788.87,Y
+PROD00192,LumixCore Electronics Series-33,Electronics,LumixCore,20422.18,Y
+PROD00193,PageTurner Books Series-34,Books,PageTurner,767.3,Y
+PROD00194,UrbanThread Fashion Series-35,Fashion,UrbanThread,5539.73,Y
+PROD00195,NovaTech Electronics Series-36,Electronics,NovaTech,25157.18,Y
+PROD00196,VoltEdge Electronics Series-37,Electronics,VoltEdge,40177.59,Y
+PROD00197,HearthPro Home Series-38,Home & Kitchen,HearthPro,1350.53,N
+PROD00198,FreshFarm Grocery Series-39,Grocery,FreshFarm,1298.41,Y
+PROD00199,PeakMotion Sports Series-40,Sports,PeakMotion,10183.68,Y
+PROD00200,OrbitBooks Books Series-1,Books,OrbitBooks,1122.4,Y
